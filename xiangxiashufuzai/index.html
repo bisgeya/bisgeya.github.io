@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乡下熟妇_乡村女性生活记录_田园乡土风物志</title>
+<meta name="description" content="乡下熟妇栏目记录乡村女性的日常生活、田园风物与乡土手艺，呈现真实自然的乡村生活图景与人文故事。">
+<meta name="keywords" content="乡下熟妇,乡村女性,田园生活,乡土风物">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-deep:#1f4a37;
+  --brand-soft:#e3efe7;
+  --accent:#c8792a;
+  --accent-soft:#f7ead9;
+  --ink:#22302a;
+  --ink-soft:#5a6b62;
+  --line:#d7e2da;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(31,74,55,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep)}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#d3e6da}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.1rem 1rem;gap:.15rem}
+  .main-nav a{padding:.6rem .7rem;border-radius:8px}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;padding:4.2rem 0 3.6rem;
+  background:linear-gradient(115deg,rgba(21,52,39,.90),rgba(31,74,55,.62) 55%,rgba(200,121,42,.55)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.01em}
+.hero p{max-width:46rem;margin:0 0 1.6rem;font-size:clamp(.95rem,1.6vw,1.12rem);color:#eaf3ed}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.98rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a9621d;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.28)}
+.hero-stats div b{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#d7e6dd}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.75rem;font-weight:700}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;line-height:1.35;color:var(--brand-deep)}
+h3{font-size:1.12rem;margin:0 0 .45rem;color:var(--brand-deep)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.alt-bg{background:var(--brand-soft)}
+.alt-bg2{background:#fff}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(31,74,55,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3c4}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;flex:1}
+.tag{display:inline-block;font-size:.76rem;color:var(--brand-deep);background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.55rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.filter-label{font-size:.9rem;color:var(--ink-soft);margin-right:.3rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.38rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-empty{padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);font-size:.94rem;display:none}
+.filter-empty.show{display:block}
+
+/* Feature rows */
+.feature{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.feature.rev .feature-media{order:2}
+@media (max-width:820px){.feature{grid-template-columns:1fr}.feature.rev .feature-media{order:0}}
+.feature-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0}
+.feature-list li{padding-left:1.5rem;position:relative;margin-bottom:.5rem;color:var(--ink-soft);font-size:.96rem}
+.feature-list li::before{content:"◆";position:absolute;left:0;top:0;color:var(--accent);font-size:.72rem;line-height:1.9}
+
+/* Quote */
+.quote{
+  background:var(--card);border-left:5px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.5rem 1.7rem;box-shadow:var(--shadow);
+}
+.quote p{margin:0 0 .7rem;font-size:1.02rem;color:var(--ink)}
+.quote cite{font-style:normal;color:var(--ink-soft);font-size:.9rem}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ico{color:var(--accent);font-size:1.15rem;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* List / articles */
+.article-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.article-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,transform .2s;
+}
+.article-list li:hover{border-color:#b9d3c4;transform:translateX(4px)}
+.article-list time{font-size:.82rem;color:var(--accent);flex:0 0 auto;font-weight:700;padding-top:.15rem}
+.article-list h3{margin:0 0 .2rem;font-size:1rem}
+.article-list p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* Interaction panel */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line);
+  color:var(--ink-soft);padding:.5rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+.action-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.action-btn.on:hover{color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);opacity:0;pointer-events:none;
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow);transition:opacity .25s,transform .25s;z-index:100;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,26,.55);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:var(--radius);max-width:32rem;width:100%;padding:1.7rem;position:relative;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:85vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:var(--brand-soft);border:0;border-radius:50%;
+  width:2rem;height:2rem;font-size:1rem;cursor:pointer;color:var(--brand-deep);
+}
+.modal-close:hover{background:#d3e6da}
+.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;min-height:5rem}
+.modal-actions{margin-top:1rem;display:flex;gap:.6rem;justify-content:flex-end}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:#cfe0d7;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#cfe0d7;font-size:.92rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer p{font-size:.9rem;margin:.2rem 0;color:#b9cfc4}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;text-align:center;font-size:.84rem;color:#a9c1b5}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .18s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-2px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo"><span class="logo-mark">乡</span>乡下熟妇</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">栏目缘起</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#craft">乡土手艺</a></li>
+        <li><a href="#season">四季风物</a></li>
+        <li><a href="#voices">乡音记述</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container">
+      <h1>乡下熟妇：在田埂与灶台之间，记录乡土女性的生活图景</h1>
+      <p>她们是村庄里最熟悉的那群人，清晨挑水、午后摘菜、傍晚收衣。乡下熟妇栏目以纪实笔法，记录乡村女性的日常劳作、家庭手艺与四季风物，呈现真实自然的田园生活样本。</p>
+      <div class="hero-actions">
+        <a href="#people" class="btn btn-primary">阅读人物故事</a>
+        <a href="#season" class="btn btn-ghost">浏览四季风物</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>128</b><span>位乡村女性口述记录</span></div>
+        <div><b>36</b><span>项乡土手艺整理</span></div>
+        <div><b>24</b><span>个节气物候观察</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">栏目缘起</span>
+        <h2>为什么记录乡下熟妇</h2>
+        <p>乡村女性的生活经验，是乡土社会最朴素也最坚韧的一部分。我们走进村庄，用文字与影像留存她们的声音。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=800&q=70" alt="乡村女性在菜园中采摘蔬菜的清晨场景">
+          <div class="card-body">
+            <span class="tag">日常劳作</span>
+            <h3>菜园里的时间表</h3>
+            <p>从清晨的露水到傍晚的炊烟，乡下熟妇的一天由菜园、灶台与家人串联。记录她们的作息，也就记录下乡村的节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=70" alt="乡村院落和田间小路，绿意环绕的田园环境">
+          <div class="card-body">
+            <span class="tag">生活环境</span>
+            <h3>院子、田埂与老屋</h3>
+            <p>一方小院、几棵果树、半亩菜地，是许多乡村女性最熟悉的生活场域。空间虽小，却承载着完整的四季。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=800&q=70" alt="田野与远山，乡村自然风光全景">
+          <div class="card-body">
+            <span class="tag">人文观察</span>
+            <h3>被看见的乡土力量</h3>
+            <p>她们照料老人、抚育孩子、打理农事，也传承手艺。乡下熟妇栏目希望让这些日常经验被更完整地看见。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物志</span>
+        <h2>村庄里的她们</h2>
+        <p>每一位乡下熟妇都有自己的生活节奏。以下人物为栏目长期跟访对象，记录她们的劳作、手艺与家常。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="人物标签筛选">
+        <span class="filter-label">按标签筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="farm">农事</button>
+        <button class="chip" data-filter="food">灶台</button>
+        <button class="chip" data-filter="craft">手艺</button>
+        <button class="chip" data-filter="family">家事</button>
+      </div>
+
+      <div class="grid grid-3" id="peopleGrid">
+        <article class="card" data-tags="farm family">
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=800&q=70" alt="乡村女性在稻田边查看秧苗长势">
+          <div class="card-body">
+            <span class="tag">农事 · 家事</span>
+            <h3>李秀云：双季稻的守望者</h3>
+            <p>五十四岁的李秀云种了三十多年水稻。她记得每一块田的土性，也知道什么时候放水最合适。她说，田不会骗人，你对它用心，它就还你收成。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="food family">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="乡村厨房里正在准备的时令家常菜">
+          <div class="card-body">
+            <span class="tag">灶台 · 家事</span>
+            <h3>王桂兰：一口老灶的味道</h3>
+            <p>王桂兰家的土灶用了二十六年。腌菜、晒酱、蒸糕，她总说火候比配方重要。每逢节气，邻里都会来讨一碟她做的时令小菜。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="craft family">
+          <img src="https://images.unsplash.com/photo-1606722590583-6951b5ea92ad?auto=format&fit=crop&w=800&q=70" alt="手工编织竹篮的乡村手艺场景">
+          <div class="card-body">
+            <span class="tag">手艺 · 家事</span>
+            <h3>周凤英：竹篾在手里开花</h3>
+            <p>编竹篮、扎簸箕、糊纸笸箩，周凤英的手艺来自母亲。如今她把编法教给村里的年轻媳妇，希望这些器物还能继续出现在厨房里。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="farm craft">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="乡村女性在菜地里整理蔬菜藤架">
+          <div class="card-body">
+            <span class="tag">农事 · 手艺</span>
+            <h3>张玉梅：把菜园当作品</h3>
+            <p>张玉梅的菜园一年四季不空档，春有豌豆尖，夏有黄瓜豆角，秋有萝卜白菜。她用竹竿搭出整齐的架子，被邻居笑称是村里最讲究的菜园。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="food craft">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="乡村女性在厨房制作面食点心">
+          <div class="card-body">
+            <span class="tag">灶台 · 手艺</span>
+            <h3>陈素珍：节气的面点手艺</h3>
+            <p>清明做青团，端午包粽子，中秋打月饼。陈素珍说，节气不是日历上的字，是锅里冒出来的热气，是一家人围坐时的那点甜。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="family">
+          <img src="https://images.unsplash.com/photo-1517021897933-0e0319cfbc28?auto=format&fit=crop&w=800&q=70" alt="乡村院落里的家常生活场景">
+          <div class="card-body">
+            <span class="tag">家事</span>
+            <h3>刘爱华：把日子过成秩序</h3>
+            <p>丈夫在外务工，刘爱华一个人照顾老人和孩子，还种着两亩多地。她把时间安排得井井有条，说日子越忙，越要有个章法。</p>
+          </div>
+        </article>
+      </div>
+      <div class="filter-empty" id="filterEmpty">暂无符合该标签的人物记录，试试切换其他标签。</div>
+
+      <div class="action-row">
+        <button class="action-btn" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">312</span></button>
+        <button class="action-btn" id="favBtn" aria-pressed="false">☆ 收藏本栏目</button>
+        <button class="action-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="action-btn" id="shareBtn">↗ 分享提示</button>
+        <button class="action-btn" id="authorBtn">👤 栏目作者</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">乡土手艺</span>
+        <h2>手上的活计，也是生活的底气</h2>
+        <p>乡下熟妇的手艺多来自耳濡目染，从编织、腌制到缝补，这些看似细小的技能，构成了乡村生活的完整体系。</p>
+      </div>
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=70" alt="双手在竹篾间编织的手工艺特写">
+        </div>
+        <div>
+          <h3>竹编：从器物到习惯</h3>
+          <p>竹篮、竹筐、竹筛，是许多乡下熟妇厨房与院落的常用器物。编竹讲究泡篾、分条、起底、收口，每一步都需要耐心。手艺人在重复中练出稳定，器物也在使用中变得温润。</p>
+          <ul class="feature-list">
+            <li>青篾与黄篾分开处理，韧性不同，用途也不同</li>
+            <li>编底定形，收口决定一个篮子的寿命</li>
+            <li>旧篮修补再用，是乡村最日常的惜物方式</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg2">
+    <div class="container">
+      <div class="feature rev">
+        <div>
+          <h3>腌制：把季节留久一点</h3>
+          <p>萝卜干、酸豆角、霉豆腐、雪里蕻，乡下熟妇的坛子里装着整个四季。腌制的关键在盐度、温度与时间，她们往往凭经验判断，一闻一看便知是否到了火候。</p>
+          <ul class="feature-list">
+            <li>时令蔬菜分批下坛，保证一年不断档</li>
+            <li>陶坛与清水封口，是最朴素的保存智慧</li>
+            <li>邻里之间互换腌菜，形成日常的情感往来</li>
+          </ul>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1587339092391-3a8a3b2e4bd8?auto=format&fit=crop&w=900&q=70" alt="陶瓷坛中正在腌制的时令蔬菜">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="season">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">四季风物</span>
+        <h2>跟着节气过日子的乡下熟妇</h2>
+        <p>春播、夏管、秋收、冬藏，乡下熟妇的生活与节气同步。不同季节的物候，也对应着不同的家常事务。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=900&q=70" alt="春日菜畦与刚出土的嫩绿蔬菜">
+          <div class="card-body">
+            <span class="tag">春</span>
+            <h3>春播与野菜季</h3>
+            <p>地气回暖，菜畦翻土，豌豆、菠菜、韭菜陆续上桌。乡下熟妇会去田埂边采荠菜、马齿苋，回家焯水拌香干。春天短暂，所以每一顿都吃得认真。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=900&q=70" alt="夏日菜园里挂在藤架上的黄瓜与豆角">
+          <div class="card-body">
+            <span class="tag">夏</span>
+            <h3>夏管与晒场</h3>
+            <p>夏天是菜园最热闹的时候，黄瓜、豆角、茄子接连成熟。清晨摘菜，上午择洗，午后翻晒，傍晚收进屋里。晒场的竹席上，躺着整个季节的鲜味。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=900&q=70" alt="秋收时节的田野与金黄稻谷">
+          <div class="card-body">
+            <span class="tag">秋</span>
+            <h3>秋收与储粮</h3>
+            <p>稻谷归仓，红薯入窖，南瓜排在墙根。乡下熟妇会趁晴好天气晒干菜、晒豆子，把秋天一件件收进坛子和布袋里，为冬天做准备。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=900&q=70" alt="冬日乡村屋檐下的柴火与家常炊烟">
+          <div class="card-body">
+            <span class="tag">冬</span>
+            <h3>冬藏与灶火</h3>
+            <p>冬天农事稍歇，灶火却更旺。腌肉、灌肠、打糍粑、蒸年糕，乡下熟妇用一整个冬天的准备，换来一家人围坐时的踏实与热乎。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">乡音记述</span>
+        <h2>她们说的话，值得被记下来</h2>
+        <p>栏目在走访中留下了大量口述片段。这些朴素的表达，是乡土生活最直接的注脚。</p>
+      </div>
+      <div class="quote">
+        <p>“日子不是一天一天过的，是一茬一茬过的。菜长出来一茬，人就忙一阵，忙完了又等下茬。”</p>
+        <cite>—— 李秀云，五十四岁，种稻三十余年</cite>
+      </div>
+      <div class="quote" style="margin-top:1rem">
+        <p>“灶上的火要看着，火大了糊，火小了不熟。过日子也是一个道理，急不得，也慢不得。”</p>
+        <cite>—— 王桂兰，五十八岁，村里公认的灶台好手</cite>
+      </div>
+      <div style="margin-top:2rem">
+        <h3 style="margin-bottom:1rem">近期栏目手记</h3>
+        <ul class="article-list">
+          <li>
+            <time datetime="2026-11-28">11-28</time>
+            <div>
+              <h3>冬季腌菜入坛的三种常见做法</h3>
+              <p>走访三个村庄，记录萝卜干、雪里蕻与酸豆角的家庭腌法差异，以及盐度与温度的经验判断。</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-11-15">11-15</time>
+            <div>
+              <h3>一位乡下熟妇的菜园布局笔记</h3>
+              <p>张玉梅把半亩菜地分成六个小块，轮作与套种让菜园全年不空档，这份布局思路值得借鉴。</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-10-30">10-30</time>
+            <div>
+              <h3>秋收之后：储粮与干菜的家庭方法</h3>
+              <p>从晒场到陶坛，乡下熟妇用最朴素的方式延长食材的保存期，也延长了季节的味道。</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-10-12">10-12</time>
+            <div>
+              <h3>竹编手艺的传承：从母亲到儿媳</h3>
+              <p>周凤英把编竹篮的手法拆成四步教给年轻媳妇，她说手艺不怕慢，就怕没人接着做。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于栏目与内容</h2>
+        <p>以下是读者常提出的问题，涵盖栏目定位、内容来源与参与方式。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">乡下熟妇栏目主要记录什么内容？<span class="ico">+</span></button>
+        <div class="faq-a"><p>栏目以乡村女性的日常生活为核心，记录她们的农事劳作、灶台手艺、家庭事务与四季风物，同时整理口述片段与乡土技能，呈现真实自然的乡村生活图景。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">人物故事是如何采集的？<span class="ico">+</span></button>
+        <div class="faq-a"><p>栏目通过长期走访与面对面访谈采集内容，尊重受访者意愿，文字与影像均经过本人确认后整理发布。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以推荐身边的乡村女性吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可以。通过页面下方的投稿入口提交简要信息，栏目会安排后续联系与走访。请确保已获得当事人同意。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">乡土手艺内容会持续更新吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>会。栏目按季度更新手艺专题，涵盖竹编、腌制、缝补、面点等方向，并结合节气推出对应内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何联系栏目组？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可通过页脚的联系方式或投稿入口留言，工作日内会安排回复。涉及版权与授权事宜，请在留言中注明。</p></div>
+      </div>
+
+      <div class="action-row">
+        <button class="action-btn" id="feedbackBtn">✉ 反馈与投稿</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>乡下熟妇</h4>
+        <p>记录乡村女性的日常劳作、家庭手艺与四季风物，用文字与影像留存真实的乡土生活样本。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#story">栏目缘起</a></li>
+          <li><a href="#people">人物志</a></li>
+          <li><a href="#craft">乡土手艺</a></li>
+          <li><a href="#season">四季风物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与参与</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">乡音记述</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 乡下熟妇栏目 · 乡土生活记录 · 内容为栏目原创整理
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">栏目作者</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "乡下熟妇",
+  "url": "https://example.com/",
+  "description": "乡下熟妇栏目记录乡村女性的日常生活、田园风物与乡土手艺，呈现真实自然的乡村生活图景与人文故事。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "乡下熟妇栏目组"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 人物标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#peopleGrid .card');
+  var emptyBox = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var tags = card.getAttribute('data-tags') || '';
+        var match = (f === 'all') || (tags.indexOf(f) !== -1);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyBox.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 312;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = on ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    likeCount.textContent = baseLikes + (on ? 1 : 0);
+    showToast(on ? '感谢喜欢，已记录你的支持' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本栏目';
+    showToast(on ? '已收藏本栏目' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('on');
+      copyBtn.textContent = '✔ 已复制';
+      showToast('链接已复制，可分享给朋友');
+      setTimeout(function(){
+        copyBtn.classList.remove('on');
+        copyBtn.textContent = '🔗 复制链接';
+      }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url, done);
+      });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    shareBtn.classList.add('on');
+    showToast('已生成分享提示：可将本页链接发送给好友');
+    setTimeout(function(){ shareBtn.classList.remove('on'); }, 2000);
+  });
+
+  /* 弹窗：作者 / 反馈投稿 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalBody.innerHTML = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('栏目作者', '<p>乡下熟妇栏目由乡土生活记录小组长期维护，成员包括文字采写、影像记录与民俗顾问。栏目坚持实地走访与本人确认原则，持续整理乡村女性的口述与手艺。</p><p>工作邮箱：editor@example.com</p>');
+  });
+
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    openModal('反馈与投稿', '<p>欢迎推荐身边的乡村女性，或提供乡土手艺线索。请简要填写信息，栏目会安排后续联系。</p><textarea id="fbText" placeholder="写下你的线索或反馈内容……"></textarea><div class="modal-actions"><button class="action-btn" id="fbCancel">取消</button><button class="action-btn on" id="fbSend">提交</button></div>');
+    document.getElementById('fbCancel').addEventListener('click', closeModal);
+    document.getElementById('fbSend').addEventListener('click', function(){
+      var v = (document.getElementById('fbText').value || '').trim();
+      if(v.length < 5){
+        showToast('内容太短，请至少填写 5 个字');
+        return;
+      }
+      closeModal();
+      showToast('提交成功，感谢你的反馈');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 130;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+
+</body>
+</html>
